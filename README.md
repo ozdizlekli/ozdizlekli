@@ -5,19 +5,43 @@
 <p align="center">
   <img src="https://img.shields.io/badge/İzmir-Türkiye-0A66C2?style=flat-square&logo=googlemaps&logoColor=white" alt="Konum" />
   <img src="https://img.shields.io/badge/Mezuniyet-Haziran%202027-6f42c1?style=flat-square" alt="Mezuniyet" />
-  <img src="https://img.shields.io/badge/Part--time%20%2F%20Full--time-a%C3%A7%C4%B1%C4%B1m-2ea44f?style=flat-square" alt="Açığım" />
+  <img src="https://img.shields.io/badge/Part--time%20%2F%20Full--time-a%C3%A7%C4%B1%C4%B1m-2ea44f?style=flat-square" alt="Açık" />
 </p>
 
 ## `{ hakkımda }`
 
 İzmir Katip Çelebi Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim (Haziran 2027'de mezun olacağım). Web uygulamaları geliştiriyor, bunlara yapay zekâ ekliyorum.
 
-- 💻 **Web geliştirme:** C# (.NET) ve TypeScript (React, Angular, NestJS) ile uçtan uca uygulamalar yapıyorum.
-- 🧱 **Backend ve mimari:** Temiz mimari, REST API ve farklı sistemlerin birbirine veri aktarması (EDI, XML) konularında çalışıyorum.
-- 🤖 **Yapay zekâ:** Görüntü işleme ve derin öğrenme modelleri eğitiyorum, bunları uygulamalara bağlıyorum.
-- 🏢 **Staj deneyimi:** Arvento ve AdresGezgini'nde ekiple, Agile/Scrum düzeninde çalıştım.
-- 🌊 **Takım projesi:** Üniversite takımımızda TEKNOFEST standartlarında bir sualtı aracının (AUV) görüntü işleme yazılımını geliştiriyorum.
-- 💬 Part-time veya full-time yazılım mühendisliği rolleri arıyorum.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>💻 Web geliştirme</h4>
+      C# (.NET) ve TypeScript (React, Angular, NestJS) ile uçtan uca uygulamalar geliştiriyorum.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🧱 Backend ve mimari</h4>
+      Temiz mimari, REST API ve sistemlerin birbirine veri aktarması (EDI, XML) üzerine çalışıyorum.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🤖 Yapay zekâ</h4>
+      Görüntü işleme ve derin öğrenme modelleri eğitiyor, bunları uygulamalara bağlıyorum.
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🏢 Staj deneyimi</h4>
+      Arvento ve AdresGezgini'nde ekiple, Agile/Scrum düzeninde çalıştım.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🌊 Takım projesi</h4>
+      Üniversite takımımda TEKNOFEST standartlarında bir sualtı aracının (AUV) görüntü işleme yazılımını geliştiriyorum.
+    </td>
+    <td width="33%" valign="top">
+      <h4>💬 Aradığım rol</h4>
+      Part-time veya full-time yazılım mühendisliği pozisyonları.
+    </td>
+  </tr>
+</table>
 
 ## `{ deneyim }`
 
@@ -42,29 +66,94 @@
 
 ### 🩺 Sağlık ve yapay zekâ
 
-- **[CheXAssist](https://github.com/ozdizlekli/KlinikDestekveTriageSistemi)**: Göğüs röntgenlerini tarayıcıda (TensorFlow.js) analiz edip vakaları risk sırasına dizen klinik karar destek uygulaması. `React` `TypeScript` `Supabase` `DenseNet121`
-- **[Akciğer Teşhis Modeli](https://github.com/ozdizlekli/akcigerteshis)**: 14 patolojiyi aynı anda tahmin eden çok etiketli sınıflandırıcı. Eğitim kodu, rapor ve sınırlamaların açıkça yazıldığı değerlendirme. `Python` `Keras`
-- **DeepSON**: DenseNet121 için genetik algoritmalarla hiperparametre arama çerçevesi. `Python` `TensorFlow`
-- **Türkçe NER Hattı**: Yapılandırılmamış Türkçe metinden varlık çıkaran özel NER hattı. `PyTorch` `spaCy` `Hugging Face`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🫁 <a href="https://github.com/ozdizlekli/KlinikDestekveTriageSistemi">CheXAssist</a></h4>
+      Göğüs röntgenlerini tarayıcıda (TensorFlow.js) analiz edip vakaları risk sırasına dizen, kararı doktora bırakan klinik karar destek uygulaması.
+      <br/><br/>
+      <code>React</code> <code>TypeScript</code> <code>Supabase</code> <code>DenseNet121</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🩻 <a href="https://github.com/ozdizlekli/akcigerteshis">Akciğer Teşhis Modeli</a></h4>
+      14 patolojiyi aynı anda tahmin eden çok etiketli sınıflandırıcı. Eğitim kodu, rapor ve sınırlamaların açıkça yazıldığı değerlendirme.
+      <br/><br/>
+      <code>Python</code> <code>Keras</code> <code>Gradio</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧬 DeepSON</h4>
+      DenseNet121 modeli için genetik algoritmalarla hiperparametre arama çerçevesi.
+      <br/><br/>
+      <code>Python</code> <code>TensorFlow</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🔤 Türkçe NER Hattı</h4>
+      Yapılandırılmamış Türkçe metinlerden varlıkları ayıklayan özel isim varlık tanıma hattı.
+      <br/><br/>
+      <code>PyTorch</code> <code>spaCy</code> <code>Hugging Face</code>
+    </td>
+  </tr>
+</table>
 
 ### 🏗️ Kurumsal ve backend
 
-- **Party & Organization Management**: DDD + CQRS ile organizasyon yönetim platformu, JWT ve 2FA, EF Core denetim kaydı. `.NET 9` `Angular`
-- **Distributed Faculty Management System**: Docker'lı Modular Monolith fakülte platformu, Redis önbellek. `NestJS` `Next.js` `PostgreSQL`
-- **B2B EDI & XML/XSLT Entegrasyon Hattı**: EDIFACT mesajlarını JSON/XML'e çeviren, SFTP aktarımı yapan konsol uygulaması. `C#` `XSLT`
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🎉 Party &amp; Organization Management</h4>
+      DDD ve CQRS ile organizasyon yönetim platformu. JWT ve 2FA kimlik doğrulama, otomatik denetim kaydı.
+      <br/><br/>
+      <code>.NET 9</code> <code>Angular</code> <code>EF Core</code>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🏫 Distributed Faculty Management</h4>
+      Docker ile çalışan Modular Monolith fakülte platformu. Redis önbellek ve PostgreSQL sorgu iyileştirmesi.
+      <br/><br/>
+      <code>NestJS</code> <code>Next.js</code> <code>PostgreSQL</code> <code>Redis</code>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🔁 B2B EDI &amp; XML/XSLT Hattı</h4>
+      EDIFACT mesajlarını JSON/XML'e çeviren, SFTP ile dosya aktaran ve hataları loglayan konsol uygulaması.
+      <br/><br/>
+      <code>C#</code> <code>EDIFACT</code> <code>XSLT</code>
+    </td>
+  </tr>
+</table>
 
 ### 🌐 Ürün
 
-- **EVCharge**: Slot optimizasyonlu, yapay zekâ destekli EV şarj rezervasyonu (mobile-first PWA), Vercel'de yayında. GBYF yarışmasında değerlendirme aşamasına seçildi. `React` `Tailwind` `Vite`
+<table>
+  <tr>
+    <td valign="top">
+      <h4>⚡ EVCharge</h4>
+      Şarj noktalarını gerçek zamanlı takip eden ve slot optimizasyonlu rezervasyon sunan, yapay zekâ destekli mobil öncelikli web uygulaması (PWA). Vercel'de yayında, GBYF yarışmasında değerlendirme aşamasına seçildi.
+      <br/><br/>
+      <code>React</code> <code>TypeScript</code> <code>Tailwind</code> <code>Vite</code> <code>Vercel</code>
+    </td>
+  </tr>
+</table>
 
 ## `{ sertifikalar }`
 
-- Clean Architecture and Domain-Driven Design (DDD) in Practice · Udemy
-- Enterprise .NET 9 & Angular Architecture Masterclass · Udemy
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🏛️ Clean Architecture and DDD in Practice</h4>
+      Udemy · Taner Saydam
+    </td>
+    <td width="50%" valign="top">
+      <h4>🅰️ Enterprise .NET 9 &amp; Angular Architecture Masterclass</h4>
+      Udemy · Taner Saydam
+    </td>
+  </tr>
+</table>
 
 ## `{ iletişim }`
 
 <p>
   <a href="https://www.linkedin.com/in/zehra-s%C4%B1la-%C3%B6zdizlekli-8b2926202"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:zehrasilaozdizlekli@gmail.com"><img src="https://img.shields.io/badge/Gmail-zehrasilaozdizlekli%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta" /></a>
   <a href="https://github.com/ozdizlekli"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
 </p>
