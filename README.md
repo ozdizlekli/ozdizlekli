@@ -1,6 +1,5 @@
-<!-- Üst dalga başlık -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=12,20,24&text=Zehra%20S%C4%B1la%20%C3%96zdizlekli&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%C2%B7%20Backend%20%C2%B7%20Uygulamal%C4%B1%20Yapay%20Zek%C3%A2&descSize=18&descAlignY=60" alt="Zehra Sıla Özdizlekli" width="100%" />
+  <img src="assets/header.svg" alt="Zehra Sıla Özdizlekli" width="100%" />
 </p>
 
 <p align="center">
@@ -66,18 +65,9 @@ const sila = {
 - Clean Architecture and Domain-Driven Design (DDD) in Practice · Udemy
 - Enterprise .NET 9 & Angular Architecture Masterclass · Udemy
 
-## `{ istatistik }`
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ozdizlekli&show_icons=true&hide_border=true&count_private=true&theme=tokyonight&bg_color=0d1117" alt="GitHub istatistikleri" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ozdizlekli&layout=donut-vertical&hide_border=true&theme=tokyonight&bg_color=0d1117" alt="Diller" height="150" />
-</p>
-
 ## `{ iletişim }`
 
 <p>
   <a href="https://www.linkedin.com/in/zehra-s%C4%B1la-%C3%B6zdizlekli-8b2926202"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/ozdizlekli"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=100&color=gradient&customColorList=12,20,24" width="100%" alt="" />
