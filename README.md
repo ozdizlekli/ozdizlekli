@@ -10,17 +10,14 @@
 
 ## `{ hakkımda }`
 
-```ts
-const sila = {
-  okul:      "İzmir Katip Çelebi Üniversitesi · Bilgisayar Mühendisliği (%100 İngilizce)",
-  odak:      ["Full-Stack (.NET & React)", "Backend & Entegrasyon", "Uygulamalı Yapay Zekâ"],
-  stajlar:   ["Arvento", "AdresGezgini"],
-  takım:     "Susona · TEKNOFEST standartlarında sualtı aracı (AUV)",
-  sevdiğim:  ["Clean Architecture", "DDD", "CQRS", "REST API", "EDI / XML-XSLT"],
-  merak:     "Yapay zekâyı ürüne dönüştürmek, modeli dürüstçe ölçmek",
-  ara:       "Yazılım mühendisliği rolleri (part-time veya full-time)",
-};
-```
+İzmir Katip Çelebi Üniversitesi Bilgisayar Mühendisliği son sınıf öğrencisiyim (Haziran 2027'de mezun olacağım). Web uygulamaları geliştiriyor, bunlara yapay zekâ ekliyorum.
+
+- 💻 **Web geliştirme:** C# (.NET) ve TypeScript (React, Angular, NestJS) ile uçtan uca uygulamalar yapıyorum.
+- 🧱 **Backend ve mimari:** Temiz mimari, REST API ve farklı sistemlerin birbirine veri aktarması (EDI, XML) konularında çalışıyorum.
+- 🤖 **Yapay zekâ:** Görüntü işleme ve derin öğrenme modelleri eğitiyorum, bunları uygulamalara bağlıyorum.
+- 🏢 **Staj deneyimi:** Arvento ve AdresGezgini'nde ekiple, Agile/Scrum düzeninde çalıştım.
+- 🌊 **Takım projesi:** Üniversite takımımızda TEKNOFEST standartlarında bir sualtı aracının (AUV) görüntü işleme yazılımını geliştiriyorum.
+- 💬 Part-time veya full-time yazılım mühendisliği rolleri arıyorum.
 
 ## `{ deneyim }`
 
