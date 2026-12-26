@@ -1,163 +1,83 @@
-<h1 align="center">Merhaba, ben Zehra Sıla 👋</h1>
-
+<!-- Üst dalga başlık -->
 <p align="center">
-  <a href="https://github.com/ozdizlekli">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=700&lines=Bilgisayar+M%C3%BChendisli%C4%9Fi+son+s%C4%B1n%C4%B1f+%C3%B6%C4%9Frencisi;Full-Stack+%E2%80%A2+.NET+%26+React;Backend+%E2%80%A2+Entegrasyon+%E2%80%A2+Uygulamal%C4%B1+Yapay+Zek%C3%A2" alt="Yazan animasyon" />
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=12,20,24&text=Zehra%20S%C4%B1la%20%C3%96zdizlekli&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%C2%B7%20Backend%20%C2%B7%20Uygulamal%C4%B1%20Yapay%20Zek%C3%A2&descSize=18&descAlignY=60" alt="Zehra Sıla Özdizlekli" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/İzmir%20Katip%20Çelebi%20Üniversitesi-Bilgisayar%20Mühendisliği-0A66C2?style=flat-square" alt="Üniversite" />
-  <img src="https://img.shields.io/badge/Odak-.NET%20%7C%20React%20%7C%20Yapay%20Zek%C3%A2-1f6feb?style=flat-square" alt="Odak" />
+  <img src="https://img.shields.io/badge/İzmir-Türkiye-0A66C2?style=flat-square&logo=googlemaps&logoColor=white" alt="Konum" />
+  <img src="https://img.shields.io/badge/Mezuniyet-Haziran%202027-6f42c1?style=flat-square" alt="Mezuniyet" />
+  <img src="https://img.shields.io/badge/Part--time%20%2F%20Full--time-a%C3%A7%C4%B1%C4%B1m-2ea44f?style=flat-square" alt="Açığım" />
 </p>
 
----
+## `{ hakkımda }`
 
-### 🙋‍♀️ Hakkımda
+```ts
+const sila = {
+  okul:      "İzmir Katip Çelebi Üniversitesi · Bilgisayar Mühendisliği (%100 İngilizce)",
+  odak:      ["Full-Stack (.NET & React)", "Backend & Entegrasyon", "Uygulamalı Yapay Zekâ"],
+  stajlar:   ["Arvento", "AdresGezgini"],
+  takım:     "Susona · TEKNOFEST standartlarında sualtı aracı (AUV)",
+  sevdiğim:  ["Clean Architecture", "DDD", "CQRS", "REST API", "EDI / XML-XSLT"],
+  merak:     "Yapay zekâyı ürüne dönüştürmek, modeli dürüstçe ölçmek",
+  ara:       "Yazılım mühendisliği rolleri (part-time veya full-time)",
+};
+```
 
-- 🎓 **İzmir Katip Çelebi Üniversitesi** Bilgisayar Mühendisliği son sınıf öğrencisiyim (%100 İngilizce, beklenen mezuniyet: Haziran 2027)
-- 💼 **Arvento** (full-stack) ve **AdresGezgini** (yazılım mühendisliği) stajlarında Agile/Scrum ekipleriyle çalıştım
-- 🌊 **Susona** üniversite takımında TEKNOFEST standartlarında bir sualtı aracı (AUV) için görüntü işleme ve kontrol yazılımı geliştiriyorum
-- 🧱 Backend ve mimariyi severim: **Clean Architecture, DDD, CQRS**, REST API'ler, sistemler arası entegrasyon (EDI, XML/XSLT)
-- 🤖 Uygulamalı yapay zekâ: görüntü işleme, derin öğrenme, genetik algoritmalar ve LLM entegrasyonları
-- 💬 Part-time veya full-time yazılım mühendisliği rollerine açığım
+## `{ deneyim }`
 
----
-
-### 🧰 Teknolojiler
-
-**Diller**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,cs,ts,js,java,php&theme=light" alt="Diller" />
-</p>
-
-**Backend ve mimari**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=dotnet,nestjs,nodejs&theme=light" alt="Backend" />
-</p>
-
-**Frontend**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,tailwind,vite,bootstrap&theme=light" alt="Frontend" />
-</p>
-
-**Veritabanı ve DevOps**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,supabase,docker,git,vercel,postman&theme=light" alt="Veritabanı ve DevOps" />
-</p>
-
-**Yapay zekâ, görüntü işleme ve robotik**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,huggingface&theme=light" alt="Yapay zeka" />
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" height="48" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square&logoColor=black" alt="YOLOv8" />
-  <img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2" />
-  <img src="https://img.shields.io/badge/Gazebo-FF6F00?style=flat-square" alt="Gazebo" />
-  <img src="https://img.shields.io/badge/MAVLink-0A66C2?style=flat-square" alt="MAVLink" />
-</p>
-
----
-
-### 🚀 Öne çıkan projeler
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🫁 <a href="https://github.com/ozdizlekli/KlinikDestekveTriageSistemi">CheXAssist</a></h4>
-      Göğüs röntgenlerini <b>tarayıcıda</b> (TensorFlow.js) analiz eden, vakaları risk seviyesine göre sıralayan ve nihai kararı doktora bırakan klinik karar destek uygulaması. 14 patoloji için DenseNet121 tabanlı model, Supabase Auth/Storage/Edge Function altyapısı.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-      <img src="https://img.shields.io/badge/TensorFlow.js-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>🩻 <a href="https://github.com/ozdizlekli/akcigerteshis">Akciğer Teşhis Modeli</a></h4>
-      NIH ChestX-ray14 üzerinde 14 patolojiyi aynı anda tahmin eden çok etiketli DenseNet121 sınıflandırıcısı. Eğitim kodu, rapor, Gradio demosu ve sınırlamaların açıkça yazıldığı değerlendirme.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" />
-      <img src="https://img.shields.io/badge/DenseNet121-6f42c1?style=flat-square" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🎉 Party &amp; Organization Management</h4>
-      DDD ve CQRS (MediatR) ile geliştirilmiş organizasyon yönetim platformu. EF Core interceptor'larıyla otomatik denetim kaydı, JWT ve 2FA kimlik doğrulama, Angular Signals ve standalone bileşenler.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>🏫 Distributed Faculty Management System</h4>
-      Docker ile konteynerleştirilmiş Modular Monolith kurumsal fakülte platformu. Redis dağıtık önbellek ve PostgreSQL sorgu optimizasyonu.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>⚡ EVCharge</h4>
-      Gerçek zamanlı şarj noktası takibi ve slot optimizasyonu yapan yapay zekâ destekli, mobile-first PWA. Vercel'de yayında. GBYF yarışmasında değerlendirme aşamasına seçildi.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h4>🔁 B2B EDI &amp; XML/XSLT Entegrasyon Hattı</h4>
-      EDIFACT (ORDERS) mesajlarını JSON/XML'e ayrıştıran, XSLT ile şema dönüşümü yapan, SFTP aktarımını otomatikleştiren ve doğrulama/ACK hatalarını loglayan konsol uygulaması.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white" />
-      <img src="https://img.shields.io/badge/EDIFACT-6f42c1?style=flat-square" />
-      <img src="https://img.shields.io/badge/XSLT-0A66C2?style=flat-square" />
-    </td>
-  </tr>
-</table>
-
-<details>
-<summary><b>Diğer projeler</b></summary>
-<br/>
-
-| Proje | Açıklama | Teknolojiler |
+| Rol | Yer | Dönem |
 |---|---|---|
-| DeepSON | DenseNet121 çok etiketli sınıflandırıcısı için genetik algoritmalarla hiperparametre arama çerçevesi | Python, TensorFlow |
-| Türkçe NER Hattı | Yapılandırılmamış Türkçe metinlerden varlık çıkaran özel Named Entity Recognition hattı | Python, PyTorch, spaCy, Hugging Face |
+| 🌊 Otonom Sistemler Geliştiricisi | Susona Elektrikli Araç Takımı (AUV) | Eyl 2025 – Günümüz |
+| 🔎 Yazılım Mühendisliği Stajyeri | AdresGezgini | Tem – Ağu 2026 |
+| 🗺️ Full-Stack Developer Stajyeri | Arvento Mobil Sistemler | Tem – Ağu 2024 ve 2025 |
 
-</details>
+## `{ teknolojiler }`
 
----
+| Alan | Araçlar |
+|:---|:---|
+| **Diller** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Backend** | ![.NET 9](https://img.shields.io/badge/.NET%209-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![CQRS](https://img.shields.io/badge/CQRS%20%2F%20MediatR-6f42c1?style=flat-square) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
+| **Veri & DevOps** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **Yapay zekâ** | ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![YOLOv8](https://img.shields.io/badge/YOLOv8-00A3A3?style=flat-square) |
+| **Robotik** | ![ROS 2](https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white) ![Gazebo](https://img.shields.io/badge/Gazebo-FF6F00?style=flat-square) ![MAVLink](https://img.shields.io/badge/MAVLink-0A66C2?style=flat-square) |
 
-### 🎓 Sertifikalar
+## `{ projeler }`
 
-- Clean Architecture and Domain-Driven Design (DDD) in Practice (Taner Saydam, Udemy)
-- Enterprise .NET 9 &amp; Angular Architecture Masterclass (Taner Saydam, Udemy)
+### 🩺 Sağlık ve yapay zekâ
 
----
+- **[CheXAssist](https://github.com/ozdizlekli/KlinikDestekveTriageSistemi)**: Göğüs röntgenlerini tarayıcıda (TensorFlow.js) analiz edip vakaları risk sırasına dizen klinik karar destek uygulaması. `React` `TypeScript` `Supabase` `DenseNet121`
+- **[Akciğer Teşhis Modeli](https://github.com/ozdizlekli/akcigerteshis)**: 14 patolojiyi aynı anda tahmin eden çok etiketli sınıflandırıcı. Eğitim kodu, rapor ve sınırlamaların açıkça yazıldığı değerlendirme. `Python` `Keras`
+- **DeepSON**: DenseNet121 için genetik algoritmalarla hiperparametre arama çerçevesi. `Python` `TensorFlow`
+- **Türkçe NER Hattı**: Yapılandırılmamış Türkçe metinden varlık çıkaran özel NER hattı. `PyTorch` `spaCy` `Hugging Face`
 
-### 📊 GitHub istatistikleri
+### 🏗️ Kurumsal ve backend
+
+- **Party & Organization Management**: DDD + CQRS ile organizasyon yönetim platformu, JWT ve 2FA, EF Core denetim kaydı. `.NET 9` `Angular`
+- **Distributed Faculty Management System**: Docker'lı Modular Monolith fakülte platformu, Redis önbellek. `NestJS` `Next.js` `PostgreSQL`
+- **B2B EDI & XML/XSLT Entegrasyon Hattı**: EDIFACT mesajlarını JSON/XML'e çeviren, SFTP aktarımı yapan konsol uygulaması. `C#` `XSLT`
+
+### 🌐 Ürün
+
+- **EVCharge**: Slot optimizasyonlu, yapay zekâ destekli EV şarj rezervasyonu (mobile-first PWA), Vercel'de yayında. GBYF yarışmasında değerlendirme aşamasına seçildi. `React` `Tailwind` `Vite`
+
+## `{ sertifikalar }`
+
+- Clean Architecture and Domain-Driven Design (DDD) in Practice · Udemy
+- Enterprise .NET 9 & Angular Architecture Masterclass · Udemy
+
+## `{ istatistik }`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ozdizlekli&show_icons=true&hide_border=true&count_private=true&theme=default" alt="GitHub istatistikleri" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ozdizlekli&layout=compact&hide_border=true&langs_count=8" alt="En çok kullanılan diller" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ozdizlekli&show_icons=true&hide_border=true&count_private=true&theme=tokyonight&bg_color=0d1117" alt="GitHub istatistikleri" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ozdizlekli&layout=donut-vertical&hide_border=true&theme=tokyonight&bg_color=0d1117" alt="Diller" height="150" />
 </p>
 
----
-
-### 🤝 İletişim
+## `{ iletişim }`
 
 <p>
-  <a href="https://www.linkedin.com/in/zehra-s%C4%B1la-%C3%B6zdizlekli-8b2926202"><img src="https://img.shields.io/badge/LinkedIn-Zehra%20S%C4%B1la%20%C3%96zdizlekli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/ozdizlekli"><img src="https://img.shields.io/badge/GitHub-ozdizlekli-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/zehra-s%C4%B1la-%C3%B6zdizlekli-8b2926202"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/ozdizlekli"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
 </p>
 
-<p align="center"><i>Öğrenmeye ve üretmeye devam. ✨</i></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=100&color=gradient&customColorList=12,20,24" width="100%" alt="" />
