@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/İzmir-Türkiye-0A66C2?style=flat-square&logo=googlemaps&logoColor=white" alt="Konum" />
   <img src="https://img.shields.io/badge/Mezuniyet-Haziran%202027-6f42c1?style=flat-square" alt="Mezuniyet" />
-  <img src="https://img.shields.io/badge/Part--time%20%2F%20Full--time-a%C3%A7%C4%B1%C4%B1m-2ea44f?style=flat-square" alt="Açığım" />
+  <img src="https://img.shields.io/badge/Part--time%20%2F%20Full--time-a%C3%A7%C4%B1%C4%B1m-2ea44f?style=flat-square" alt="Açık" />
 </p>
 
 ---
